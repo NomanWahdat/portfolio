@@ -43,14 +43,23 @@ const ContactPage = () => {
     });
 
     try {
-      // Get form data
       const form = e.target;
-      const formData = new FormData(form);
+      const action = form.getAttribute("action") || "";
+      const method = form.getAttribute("method") || "POST";
+      const response = await fetch(action, {
+        method,
+        body: new FormData(form),
+        headers: {
+          Accept: "application/json",
+        },
+      });
+      const responseBody = await response.json().catch(() => null);
 
-      // Submit form
-      await form.submit();
+      if (!response.ok || responseBody?.success === false) {
+        const message = responseBody?.message || "Form submission failed";
+        throw new Error(message);
+      }
 
-      // Show success message
       Swal.fire({
         title: 'Success!',
         text: 'Your message has been sent successfully!',
@@ -60,16 +69,20 @@ const ContactPage = () => {
         timerProgressBar: true
       });
 
-      // Reset form
       setFormData({
         name: "",
         email: "",
         message: "",
       });
     } catch (error) {
+      const rawMessage = error?.message || '';
+      const isNetworkError = /Failed to fetch|NetworkError/i.test(rawMessage);
+      const errorMessage = isNetworkError
+        ? 'Request blocked by the browser (CORS/network). Please try again, or contact me directly at nomanwahdat@gmail.com.'
+        : rawMessage || 'Something went wrong. Please try again later.';
       Swal.fire({
         title: 'Error!',
-        text: 'Something went wrong. Please try again later.',
+        text: errorMessage,
         icon: 'error',
         confirmButtonColor: '#6366f1'
       });
@@ -131,7 +144,7 @@ const ContactPage = () => {
             </div>
 
             <form 
-              action="https://formsubmit.co/ekizulfarrachman@gmail.com"
+              action="https://formsubmit.co/ajax/nomanwahdat@gmail.com"
               method="POST"
               onSubmit={handleSubmit}
               className="space-y-6"
@@ -139,6 +152,8 @@ const ContactPage = () => {
               {/* FormSubmit Configuration */}
               <input type="hidden" name="_template" value="table" />
               <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_subject" value="Portfolio Contact Message" />
+              <input type="hidden" name="_replyto" value={formData.email} />
 
               <div
                 data-aos="fade-up"
@@ -200,6 +215,15 @@ const ContactPage = () => {
                 <Send className="w-5 h-5" />
                 {isSubmitting ? 'Sending...' : 'Send Message'}
               </button>
+              <p className="text-xs text-gray-400 text-center">
+                If the form fails, email me directly at{' '}
+                <a
+                  href="mailto:nomanwahdat@gmail.com"
+                  className="text-[#a855f7] hover:underline"
+                >
+                  nomanwahdat@gmail.com
+                </a>.
+              </p>
             </form>
 
             <div className="mt-10 pt-6 border-t border-white/10 flex justify-center space-x-6">

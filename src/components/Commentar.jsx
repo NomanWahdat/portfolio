@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef, useCallback, memo } from 'react';
 import { getDocs, addDoc, collection, onSnapshot, query, orderBy, serverTimestamp } from 'firebase/firestore';
-import { ref, uploadBytes, getDownloadURL } from 'firebase/storage';
-import { db, storage } from '../firebase-comment';
+// import { ref, uploadBytes, getDownloadURL } from 'firebase/storage';
+import { db, storage } from '../firebase';
 import { MessageCircle, UserCircle2, Loader2, AlertCircle, Send, ImagePlus, X } from 'lucide-react';
 import AOS from "aos";
 import "aos/dist/aos.css";
@@ -85,7 +85,7 @@ const CommentForm = memo(({ onSubmit, isSubmitting, error }) => {
                 <input
                     type="text"
                     value={userName}
-                    onChange={(e) => setUserName(e.target.value)}z
+                    onChange={(e) => setUserName(e.target.value)}
                     placeholder="Enter your name"
                     className="w-full p-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder-gray-400 focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 transition-all"
                     required
@@ -106,7 +106,7 @@ const CommentForm = memo(({ onSubmit, isSubmitting, error }) => {
                 />
             </div>
 
-            <div className="space-y-2" data-aos="fade-up" data-aos-duration="1400">
+            {/* <div className="space-y-2" data-aos="fade-up" data-aos-duration="1400">
                 <label className="block text-sm font-medium text-white">
                     Profile Photo <span className="text-gray-400">(optional)</span>
                 </label>
@@ -154,7 +154,7 @@ const CommentForm = memo(({ onSubmit, isSubmitting, error }) => {
                         </div>
                     )}
                 </div>
-            </div>
+            </div> */}
 
             <button
                 type="submit"
@@ -195,7 +195,7 @@ const Komentar = () => {
     }, []);
 
     useEffect(() => {
-        const commentsRef = collection(db, 'portfolio-comments');
+        const commentsRef = collection(db, 'comments');
         const q = query(commentsRef, orderBy('createdAt', 'desc'));
         
         return onSnapshot(q, (querySnapshot) => {
@@ -220,7 +220,7 @@ const Komentar = () => {
         
         try {
             const profileImageUrl = await uploadImage(imageFile);
-            await addDoc(collection(db, 'portfolio-comments'), {
+            await addDoc(collection(db, 'comments'), {
                 content: newComment,
                 userName,
                 profileImage: profileImageUrl,

@@ -1,0 +1,197 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 6500 >>
+stream
+BT
+/F2 18 Tf 50 740 Td
+(NOMAN WAHDAT) Tj
+ET
+BT
+/F1 11 Tf 50 720 Td
+(AI Automation Engineer | AI Agents & Intelligent Systems) Tj
+ET
+BT
+/F1 9 Tf 50 705 Td
+(Email: nomanwahdat@gmail.com | Phone: +92 336 262 639 | Location: Pakistan / Remote) Tj
+ET
+BT
+/F1 9 Tf 50 695 Td
+(Languages: English, Dari, Pashto, Farsi) Tj
+ET
+BT
+/F2 12 Tf 50 670 Td
+(PROFESSIONAL SUMMARY) Tj
+ET
+BT
+/F1 10 Tf 50 655 Td
+(AI Automation Engineer with proven expertise in designing and implementing intelligent automation systems,) Tj
+0 -12 Td
+(AI agents, and LLM-powered workflows. Specialized in building practical backend solutions using Python,) Tj
+0 -12 Td
+(REST APIs, and modern cloud architectures. Strong background in workflow automation, API integrations,) Tj
+0 -12 Td
+(and AI-powered intelligent systems that solve real-world business problems.) Tj
+ET
+BT
+/F2 12 Tf 50 605 Td
+(TECHNICAL SKILLS) Tj
+ET
+BT
+/F1 10 Tf 50 590 Td
+(Programming & Backend: Python, Django, FastAPI, REST APIs, JSON, Webhooks) Tj
+0 -12 Td
+(Databases: PostgreSQL, SQL, NoSQL, SQLite) Tj
+0 -12 Td
+(AI & Automation: AI Agents, LLM Integration, Groq API, Gemini API, LangChain, Prompt Engineering) Tj
+0 -12 Td
+(Integrations: API Integration, n8n, Zapier, Selenium, Automation Pipelines) Tj
+0 -12 Td
+(DevOps & Tools: Docker, Git, Linux, GitHub, VS Code, Nginx) Tj
+0 -12 Td
+(Additional: System Design, Debugging, Security Basics, NLP, Cloud Architecture) Tj
+ET
+BT
+/F2 12 Tf 50 500 Td
+(PROFESSIONAL EXPERIENCE) Tj
+ET
+BT
+/F2 11 Tf 50 485 Td
+(AI Automation Engineering Intern) Tj
+/F1 10 Tf 400 485 Td
+(3 Months | 2024) Tj
+ET
+BT
+/F1 10 Tf 50 472 Td
+(Al-Khawarizmi Institute of Computer Science, Kabul) Tj
+0 -12 Td
+(\252 Designed and built automation workflows using Python and REST APIs) Tj
+0 -12 Td
+(\252 Worked with AI-powered systems, prompt engineering, and LLM workflows) Tj
+0 -12 Td
+(\252 Developed backend integrations and automation tools with Django) Tj
+0 -12 Td
+(\252 Assisted in testing, debugging, and optimizing AI automation pipelines) Tj
+ET
+BT
+/F2 11 Tf 50 420 Td
+(Junior Backend & Automation Developer) Tj
+/F1 10 Tf 400 420 Td
+(8 Months | 2024-2025) Tj
+ET
+BT
+/F1 10 Tf 50 407 Td
+(TechNova Solutions, Pakistan) Tj
+0 -12 Td
+(\252 Developed scalable REST APIs using Django and FastAPI frameworks) Tj
+0 -12 Td
+(\252 Built workflow automation systems connecting multiple APIs and services) Tj
+0 -12 Td
+(\252 Integrated third-party APIs and webhook systems for data processing) Tj
+0 -12 Td
+(\252 Improved backend performance and system reliability through optimization) Tj
+ET
+BT
+/F2 11 Tf 50 355 Td
+(AI Workflow & Integration Associate) Tj
+/F1 10 Tf 400 355 Td
+(9 Months | 2024-2025) Tj
+ET
+BT
+/F1 10 Tf 50 342 Td
+(SmartFlow Technologies, Pakistan) Tj
+0 -12 Td
+(\252 Worked on AI-integrated automation systems and intelligent workflows) Tj
+0 -12 Td
+(\252 Built API integrations and workflow automation using n8n and Zapier) Tj
+0 -12 Td
+(\252 Assisted in development of AI-powered backend systems with LLM integration) Tj
+0 -12 Td
+(\252 Debugged and optimized automation pipelines for reliability and performance) Tj
+ET
+BT
+/F2 12 Tf 50 285 Td
+(EDUCATION) Tj
+ET
+BT
+/F2 11 Tf 50 270 Td
+(Bachelor of Science in Computer Science) Tj
+/F1 10 Tf 400 270 Td
+(2021-2025) Tj
+ET
+BT
+/F1 10 Tf 50 257 Td
+(University of Engineering and Technology (UET) Lahore, Pakistan) Tj
+0 -12 Td
+(Merit-Based Academic Scholarship | Coursework: Network Security, Operating Systems, Computer Networks) Tj
+ET
+BT
+/F2 11 Tf 50 230 Td
+(High School Diploma (Grade A+)) Tj
+/F1 10 Tf 400 230 Td
+(2008-2020) Tj
+ET
+BT
+/F1 10 Tf 50 217 Td
+(Istiqlal High School, Jalalabad, Afghanistan | Score: 97.01%) Tj
+ET
+BT
+/F2 12 Tf 50 195 Td
+(CERTIFICATIONS) Tj
+ET
+BT
+/F1 10 Tf 50 180 Td
+(\252 AI Automation Engineering Certificate - Al-Khawarizmi Institute of Computer Science) Tj
+0 -12 Td
+(\252 Python Backend Development Certification) Tj
+0 -12 Td
+(\252 REST API & Workflow Automation Certification) Tj
+ET
+BT
+/F2 12 Tf 50 145 Td
+(KEY PROJECTS) Tj
+ET
+BT
+/F1 9 Tf 50 130 Td
+(AI Recruitment Screening System: AI-powered recruitment platform automating CV parsing and intelligent) Tj
+0 -10 Td
+(candidate matching with Groq/Gemini integration. Tech: Python, Django, PostgreSQL, React) Tj
+0 -10 Td
+(AI Automation Workflow System: Full-stack SaaS for AI-powered workflow automation with visual builder) Tj
+0 -10 Td
+(and multi-provider LLM support. Tech: Python, Django, React, Docker) Tj
+0 -10 Td
+(AI Email & Ticket Assistant: Customer support automation with AI-powered classification and response) Tj
+0 -10 Td
+(generation. Tech: Python, Django, React, FastAPI, PostgreSQL) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000259 00000 n 
+0000006811 00000 n 
+0000006886 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6966
+%%EOF

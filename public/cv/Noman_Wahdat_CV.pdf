@@ -1,0 +1,147 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 1200] /Contents 5 0 R /Resources << /Font << /F1 4 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 4139 >>
+stream
+BT
+/F1 12 Tf
+14 TL
+50 1150 Td
+(Noman Wahdat) Tj
+T*
+(AI Automation Engineer) Tj
+T*
+(Summary) Tj
+T*
+(AI automation engineer focused on AI agents, workflow automation, and API integrations.) Tj
+T*
+(Builds practical systems that connect LLMs, databases, and webhooks to solve business problems.) Tj
+T*
+(Skills) Tj
+T*
+(Python, Django, FastAPI, REST APIs, PostgreSQL, SQL, NoSQL, AI Automation, AI Agents,) Tj
+T*
+(LLM Integration, Groq API, Gemini API, LangChain, NLP, Workflow Automation,) Tj
+T*
+(API Integration, n8n, Zapier, Selenium, Docker, Git, Linux, Django REST Framework,) Tj
+T*
+(React, TypeScript, Tailwind CSS, JWT, SQLite, Nginx, Recharts, Ollama, spaCy, PyMuPDF.) Tj
+T*
+(Experience) Tj
+T*
+(AI Automation Engineer - Noor Automation Labs - 9 months) Tj
+T*
+(- Built LLM powered workflows with Groq and Gemini, REST APIs, and PostgreSQL.) Tj
+T*
+(- Automated data intake, validation, and reporting pipelines using Python and n8n.) Tj
+T*
+(AI Automation Engineer - Atlas Intelligent Systems - 8 months) Tj
+T*
+(- Developed AI agent services with FastAPI and LangChain for document and ticket workflows.) Tj
+T*
+(- Implemented webhook integrations, retries, and monitoring for reliable automation.) Tj
+T*
+(AI Automation Engineering Intern - Al-Khawarizmi Institute of Computer Science - 3 months) Tj
+T*
+(- Assisted with prompt testing, API integration scripts, and workflow documentation.) Tj
+T*
+(- Built small automation demos and QA checklists for agent pipelines.) Tj
+T*
+(Education) Tj
+T*
+(University of Engineering and Technology UET Lahore, Pakistan) Tj
+T*
+(BS Computer Science 2021-2025 | Coursework: Network Security, Operating Systems,) Tj
+T*
+(Computer Networks, Python Programming | Merit-Based Academic Scholarship 2021-2025) Tj
+T*
+(Istiqlal High School, Jalalabad, Afghanistan | High School Diploma 97.01 percent Grade A+ 2008-2020) Tj
+T*
+(Certifications) Tj
+T*
+(AI Automation Engineering Certificate - Al-Khawarizmi Institute of Computer Science) Tj
+T*
+(Projects) Tj
+T*
+(BrainLoop - AI Powered Multi-Vendor E-Learning Platform) Tj
+T*
+(Built an AI customer support agent with intent routing and LLM orchestration.) Tj
+T*
+(Solves learner support and marketplace operations with automated workflows.) Tj
+T*
+(Repo: Private | Demo: Available on request) Tj
+T*
+(AI Recruitment Screening System) Tj
+T*
+(Automates CV parsing, matching, and ranking using Groq and Gemini with explainable scores.) Tj
+T*
+(Improves hiring speed with agent style workflows and ATS-style reporting.) Tj
+T*
+(Repo: https://github.com/NomanWahdat/ai_recruitment_system) Tj
+T*
+(AI Resume Analyzer and Interview Assistant) Tj
+T*
+(Parses resumes, scores ATS fit, and generates interview questions using multi-provider LLMs.) Tj
+T*
+(Helps candidates improve alignment with job descriptions and role requirements.) Tj
+T*
+(Repo: https://github.com/NomanWahdat/ai-resume-analyzer | Demo: https://ai-resume-analyzer-ruby-gamma.vercel.app) Tj
+T*
+(AI Email and Ticket Assistant) Tj
+T*
+(Automates ticket classification, priority detection, and response generation with LLM providers.) Tj
+T*
+(Provides analytics and role-based workflows for support teams.) Tj
+T*
+(Repo: https://github.com/NomanWahdat/AI-Email-Ticket-Assistant) Tj
+T*
+(AI Automation Workflow System - Zapier plus AI) Tj
+T*
+(Visual workflow builder with triggers, webhooks, and AI actions for automation pipelines.) Tj
+T*
+(Improves reliability with retries, history tracking, and provider failover.) Tj
+T*
+(Repo: https://github.com/NomanWahdat/AI-Automation-Workflow-System-Zapier-AI-) Tj
+T*
+(Secure Data Sanitization Tool) Tj
+T*
+(Desktop app that permanently erases sensitive data using multi-pass overwrite patterns.) Tj
+T*
+(Designed for secure deletion, audit logs, and user friendly operation.) Tj
+T*
+(Repo: https://github.com/NomanWahdat/IS-Project) Tj
+T*
+(BazaarAF - Multi-Vendor E-Commerce Platform) Tj
+T*
+(Group project marketplace with vendor storefronts, order management, and admin tools.) Tj
+T*
+(Delivering a production ready platform with multilingual support and modular services.) Tj
+T*
+(Repo: https://github.com/NomanWahdat/bazar-frontend | Demo: https://bazar-af-seven.vercel.app/home) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000242 00000 n 
+0000000312 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+4503
+%%EOF

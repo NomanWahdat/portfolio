@@ -1,20 +1,33 @@
 import { initializeApp } from "firebase/app";
-import { getFirestore } from "firebase/firestore"
-import { collection, addDoc, getDocs } from "@firebase/firestore"; // Perbarui ini
+import { getFirestore, collection, addDoc, getDocs } from "firebase/firestore";
+
+import { getStorage } from "firebase/storage";
 
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyB-lfUt1adpQ0KYcFFW_oAWTJVfHDOOZy8",
-  authDomain: "portofolio-web-3e8e8.firebaseapp.com",
-  projectId: "portofolio-web-3e8e8",
-  storageBucket: "portofolio-web-3e8e8.appspot.com",
-  messagingSenderId: "25195509306",
-  appId: "1:25195509306:web:2b635dcf997137bf612703"
+  apiKey: "AIzaSyC6RwPMZ6b3K-4N5DCZiwb95P4vidA_oC0",
+  authDomain: "portfolio-web-8afbb.firebaseapp.com",
+  projectId: "portfolio-web-8afbb",
+  storageBucket: "portfolio-web-8afbb.firebasestorage.app",
+  messagingSenderId: "697269979751",
+  appId: "1:697269979751:web:fba7f5e7a7687186bc22c2"
 };
 
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
+ 
+// Initialize Firestore Database
 const db = getFirestore(app);
-
-export { db, collection, addDoc };
+ 
+// Initialize Firebase Storage (for profile images in comments)
+const storage = getStorage(app);
+ 
+// Export all necessary modules
+export { 
+  db, 
+  storage,
+  collection, 
+  addDoc,
+  getDocs
+};

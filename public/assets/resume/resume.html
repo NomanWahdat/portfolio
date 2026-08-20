@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noman Wahdat - Frontend Developer Resume</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Calibri', 'Segoe UI', sans-serif;
+            line-height: 1.3;
+            color: #1a1a1a;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        .download-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #6366f1, #a855f7);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+        .resume-container {
+            max-width: 8.5in;
+            background: white;
+            margin: 0 auto;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            padding: 0.5in;
+            line-height: 1.3;
+        }
+        .header {
+            border-bottom: 2px solid #6366f1;
+            padding-bottom: 8px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .name {
+            font-size: 18px;
+            font-weight: bold;
+            color: #1a1a1a;
+            margin-bottom: 2px;
+            letter-spacing: 0.5px;
+        }
+        .title {
+            font-size: 11px;
+            color: #6366f1;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        .contact-info {
+            font-size: 9px;
+            color: #444;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .contact-divider {
+            color: #999;
+        }
+        .section {
+            margin-bottom: 8px;
+        }
+        .section-title {
+            font-size: 11px;
+            font-weight: bold;
+            color: #1a1a1a;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding-bottom: 3px;
+            border-bottom: 1px solid #6366f1;
+            margin-bottom: 6px;
+            page-break-after: avoid;
+            break-after: avoid;
+        }
+        .entry {
+            margin-bottom: 6px;
+            page-break-inside: avoid;
+            break-inside: avoid;
+            display: inline-block;
+            width: 100%;
+        }
+        .entry-header,
+        .entry-subtitle,
+        .entry-content {
+            page-break-inside: avoid;
+            break-inside: avoid;
+        }
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 1px;
+            flex-wrap: wrap;
+        }
+        .entry-title {
+            font-size: 10px;
+            font-weight: bold;
+            color: #1a1a1a;
+            flex: 1;
+        }
+        .entry-meta {
+            font-size: 9px;
+            color: #6366f1;
+            font-weight: 600;
+            white-space: nowrap;
+            margin-left: 8px;
+        }
+        .entry-subtitle {
+            font-size: 9px;
+            color: #666;
+            margin-bottom: 2px;
+        }
+        .entry-content {
+            font-size: 9px;
+            color: #333;
+            line-height: 1.3;
+        }
+        .entry-content ul {
+            margin-left: 14px;
+            margin-top: 2px;
+        }
+        .entry-content li {
+            margin-bottom: 1px;
+        }
+        .summary {
+            font-size: 9px;
+            color: #333;
+            line-height: 1.35;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6px;
+            font-size: 9px;
+            page-break-inside: avoid;
+            break-inside: avoid;
+        }
+        .skill-category {
+            margin-bottom: 2px;
+        }
+        .skill-label {
+            font-weight: bold;
+            color: #6366f1;
+            display: inline;
+        }
+        .skill-items {
+            color: #333;
+            display: inline;
+        }
+        .project-title {
+            font-size: 10px;
+            font-weight: bold;
+            color: #1a1a1a;
+            margin-bottom: 1px;
+        }
+        .tech-stack {
+            font-size: 8px;
+            color: #666;
+            margin-bottom: 1px;
+        }
+        .highlight {
+            color: #6366f1;
+            font-weight: 600;
+        }
+        @media print {
+            body {
+                padding: 0;
+                background: white;
+            }
+            .resume-container {
+                box-shadow: none;
+                margin: 0;
+            }
+            .download-btn {
+                display: none;
+            }
+
+            .section-title {
+                page-break-after: avoid;
+                break-after: avoid;
+            }
+
+            .skills-grid,
+            .entry,
+            .entry-header,
+            .entry-subtitle,
+            .entry-content {
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <button class="download-btn" onclick="downloadPDF()">📥 Download PDF</button>
+    
+    <div class="resume-container" id="resumeContent">
+        <!-- Header -->
+        <div class="header">
+            <div class="name">NOMAN WAHDAT</div>
+            <div class="title">Frontend Developer | React | JavaScript | REST APIs | Real-Time Applications</div>
+            <div class="contact-info">
+                <span>nomanwahdat@gmail.com</span>
+                <span class="contact-divider">|</span>
+                <span>+92 336 262 639</span>
+                <span class="contact-divider">|</span>
+                <span>Pakistan / Remote</span>
+            </div>
+        </div>
+
+        <!-- Professional Summary -->
+        <div class="section">
+            <div class="section-title">Professional Summary</div>
+            <div class="summary">
+                Frontend Developer with 3+ years of professional experience across React, React Native, REST APIs, and production web and mobile applications. Experienced in real-time communication concepts including WebRTC audio/video calling, WebSockets, Socket.IO signaling, authentication, and responsive component architecture. Strong record of delivering maintainable features in collaborative, production-focused environments.
+            </div>
+        </div>
+
+        <!-- Technical Skills -->
+        <div class="section">
+            <div class="section-title">Technical Skills</div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <span class="skill-label">Frontend:</span>
+                    <span class="skill-items">React, JavaScript, HTML5, CSS3, Tailwind CSS, Responsive Design</span>
+                </div>
+                <div class="skill-category">
+                    <span class="skill-label">Mobile:</span>
+                    <span class="skill-items">React Native, Cross-Platform Development</span>
+                </div>
+                <div class="skill-category">
+                    <span class="skill-label">APIs:</span>
+                    <span class="skill-items">RESTful APIs, JSON, JWT Authentication, API Integration</span>
+                </div>
+                <div class="skill-category">
+                    <span class="skill-label">Real-Time:</span>
+                    <span class="skill-items">WebSockets, WebRTC, Real-Time Communication</span>
+                </div>
+                <div class="skill-category">
+                    <span class="skill-label">Build Tools:</span>
+                    <span class="skill-items">Vite, npm, Yarn, Git, GitHub</span>
+                </div>
+                <div class="skill-category">
+                    <span class="skill-label">Backend Integration:</span>
+                    <span class="skill-items">Django REST Framework, Python, PostgreSQL, SQL</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Professional Experience -->
+        <div class="section">
+            <div class="section-title">Professional Experience</div>
+            
+            <div class="entry">
+                <div class="entry-header">
+                    <div class="entry-title">Frontend Engineer (React Native)</div>
+                    <div class="entry-meta">15 Oct 2025 – 10 Aug 2026</div>
+                </div>
+                <div class="entry-subtitle">TechloSet | Faisalabad / Sacramento</div>
+                <div class="entry-content">
+                    <ul>
+                        <li>Built and maintained cross-platform React Native applications for iOS and Android</li>
+                        <li>Focused on performance, clean architecture, and seamless mobile user experiences</li>
+                        <li>Collaborated with product, design, and backend teams to deliver production features</li>
+                        <li>Supported continuous improvements across mobile application workflows</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <div class="entry-title">Junior Full Stack Developer (ReactJS / React Native)</div>
+                    <div class="entry-meta">2 Mar 2025 – 5 Oct 2025</div>
+                </div>
+                <div class="entry-subtitle">Exeonic | Faisalabad</div>
+                <div class="entry-content">
+                    <ul>
+                        <li>Developed and delivered web and mobile applications using ReactJS, React Native, and TypeScript</li>
+                        <li>Contributed to production-grade features and client projects under agile methodologies</li>
+                        <li>Applied clean code principles, problem-solving, and collaborative development practices</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <div class="entry-title">React Native Intern</div>
+                    <div class="entry-meta">1 Oct 2024 – 2 Mar 2025</div>
+                </div>
+                <div class="entry-subtitle">TechSwivel | Lahore</div>
+                <div class="entry-content">
+                    <ul>
+                        <li>Built iOS and Android React Native projects using JavaScript and TypeScript</li>
+                        <li>Integrated REST APIs, SQL, Firebase, and third-party services</li>
+                        <li>Strengthened practical skills in object-oriented programming, data structures, and problem-solving</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <div class="entry-title">React Native Intern</div>
+                    <div class="entry-meta">5 Apr 2024 – 25 Sep 2024</div>
+                </div>
+                <div class="entry-subtitle">Cipher Developers | Lahore</div>
+                <div class="entry-content">
+                    <ul>
+                        <li>Contributed to production-level mobile applications using React Native and Expo</li>
+                        <li>Implemented features, modular code, debugging, performance improvements, and REST API integrations</li>
+                        <li>Worked under a development team with a focus on maintainable application delivery</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <div class="entry-title">React Native Mobile App Developer Intern</div>
+                    <div class="entry-meta">9 Nov 2023 – 1 Apr 2024</div>
+                </div>
+                <div class="entry-subtitle">CodVise | Lahore</div>
+                <div class="entry-content">
+                    <ul>
+                        <li>Developed cross-platform mobile applications with React Native and JavaScript</li>
+                        <li>Gained practical experience building real-world iOS and Android application features</li>
+                        <li>Contributed effectively to development tasks under mentorship of the engineering team</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Education -->
+        <div class="section">
+            <div class="section-title">Education</div>
+            
+            <div class="entry">
+                <div class="entry-header">
+                    <div class="entry-title">B.S. Computer Science</div>
+                    <div class="entry-meta">2021–2025</div>
+                </div>
+                <div class="entry-subtitle">University of Engineering and Technology (UET) Lahore | Merit Scholarship</div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <div class="entry-title">High School Diploma (A+)</div>
+                    <div class="entry-meta">2008–2020</div>
+                </div>
+                <div class="entry-subtitle">Istiqlal High School, Jalalabad | Score: 97.01%</div>
+            </div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="section">
+            <div class="section-title">Certifications & Training</div>
+            <div class="entry-content">
+                <ul>
+                    <li><span class="highlight">Frontend Engineer (React Native)</span> – TechloSet | Professional experience certificate, 15 Oct 2025 – 10 Aug 2026</li>
+                    <li><span class="highlight">Junior Full Stack Developer (ReactJS / React Native)</span> – Exeonic | Professional experience certificate, 2 Mar 2025 – 5 Oct 2025</li>
+                    <li><span class="highlight">React Native Intern</span> – TechSwivel | Internship completion certificate, 1 Oct 2024 – 2 Mar 2025</li>
+                    <li><span class="highlight">React Native Intern</span> – Cipher Developers | Internship completion certificate, 5 Apr 2024 – 25 Sep 2024</li>
+                    <li><span class="highlight">React Native Mobile App Developer Intern</span> – CodVise | Internship completion certificate, 9 Nov 2023 – 1 Apr 2024</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Key Projects -->
+        <div class="section">
+            <div class="section-title">Featured Projects</div>
+            
+            <div class="entry">
+                <div class="project-title">ConnectCall – Real-Time Video & Audio Communication Platform</div>
+                <div class="tech-stack"><span class="highlight">React</span>, JavaScript, WebRTC, WebSockets, Socket.IO, Node.js, Express, REST APIs, PostgreSQL, JWT</div>
+                <div class="entry-content">
+                    Real-time communication platform demonstrating 1-to-1 video and audio calling, camera and microphone controls, screen sharing, local and remote media previews, WebRTC peer connection management, SDP signaling, ICE candidate exchange, participant presence, and reconnection handling.
+                </div>
+            </div>
+
+            <div class="entry">
+                <div class="project-title">ConnectCall Mobile – React Native Communication Client</div>
+                <div class="tech-stack"><span class="highlight">React Native</span>, Expo, JavaScript, WebRTC, WebSockets, REST APIs, Node.js, Express, JWT</div>
+                <div class="entry-content">
+                    Cross-platform iOS and Android communication client with authentication, contact presence, incoming and outgoing calls, audio/video modes, mobile permissions, call controls, call history, and automatic reconnection.
+                </div>
+            </div>
+
+            <div class="entry">
+                <div class="project-title">RealTimeChat – WebSocket Messaging Platform</div>
+                <div class="tech-stack"><span class="highlight">React</span>, JavaScript, WebSockets, Socket.IO, Node.js, Express, PostgreSQL, REST APIs, JWT</div>
+                <div class="entry-content">
+                    Real-time messaging application demonstrating one-to-one communication, online/offline presence, typing indicators, delivery status, read receipts, message history, notifications, connection management, and responsive chat workflows.
+                </div>
+            </div>
+
+            <div class="entry">
+                <div class="project-title">Rayan Tech Solution – Company Website</div>
+                <div class="tech-stack"><span class="highlight">React</span>, CSS3, Responsive Design, HTML5, Component-Based Architecture</div>
+                <div class="entry-content">
+                    Production company website with responsive design, mobile-friendly interface, interactive navigation, and optimized user experience. Demonstrates independent development, deployment, and maintenance.
+                    <br><strong>Live:</strong> https://rayan-tech-solution.tech/
+                </div>
+            </div>
+
+            <div class="entry">
+                <div class="project-title">AI Resume Analyzer & Interview Assistant</div>
+                <div class="tech-stack"><span class="highlight">React</span>, FastAPI, REST APIs, Responsive Components</div>
+                <div class="entry-content">
+                    Career platform with React frontend for resume parsing, ATS scoring, and interview preparation. Demonstrates responsive UI, API integration, and user workflow optimization. Helped 200+ candidates improve job alignment.
+                </div>
+            </div>
+
+            <div class="entry">
+                <div class="project-title">BrainLoop – AI-Powered Multi-Vendor E-Learning Platform</div>
+                <div class="tech-stack"><span class="highlight">React</span>, Vite, Tailwind CSS, REST APIs, JWT Authentication, Django REST Framework, PostgreSQL</div>
+                <div class="entry-content">
+                    Production-ready e-learning marketplace with React frontend, responsive design, course and book management, dynamic shopping cart, secure checkout, user authentication, course enrollment, and REST API integration.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function downloadPDF() {
+            const element = document.getElementById('resumeContent');
+            const opt = {
+                margin: 0.5,
+                filename: 'Noman_Wahdat_Frontend_Developer_Resume.pdf',
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { scale: 2 },
+                jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' },
+                pagebreak: { mode: ['css', 'legacy'], avoid: ['.section-title', '.skills-grid', '.entry', '.entry-header', '.entry-subtitle', '.entry-content'] }
+            };
+            html2pdf().set(opt).from(element).save();
+        }
+    </script>
+</body>
+</html>

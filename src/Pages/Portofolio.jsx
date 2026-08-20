@@ -2,7 +2,7 @@ import React, { useEffect, useState, useCallback } from "react";
 import { db, collection } from "../firebase";
 import { getDocs } from "firebase/firestore";
 import PropTypes from "prop-types";
-import SwipeableViews from "react-swipeable-views";
+// import SwipeableViews from "react-swipeable-views";
 import { useTheme } from "@mui/material/styles";
 import AppBar from "@mui/material/AppBar";
 import Tabs from "@mui/material/Tabs";
@@ -15,6 +15,8 @@ import AOS from "aos";
 import "aos/dist/aos.css";
 import Certificate from "../components/Certificate";
 import { Code, Award, Boxes } from "lucide-react";
+import { featuredProjects, otherProjects } from "../data/featuredProject";
+import { certificates as bundledCertificates } from "../data/certificates";
 
 // Separate ShowMore/ShowLess button component
 const ToggleButton = ({ onClick, isShowingMore }) => (
@@ -101,19 +103,35 @@ function a11yProps(index) {
 }
 
 const techStacks = [
-  { icon: "html.svg", language: "HTML" },
-  { icon: "css.svg", language: "CSS" },
-  { icon: "javascript.svg", language: "JavaScript" },
+  { icon: "python.svg", language: "Python" },
+  { icon: "django.svg", language: "Django" },
+  { icon: "reactjs.svg", language: "React" },
+  { icon: "react-native.svg", language: "React Native" },
+  { icon: "webrtc.svg", language: "WebRTC" },
+  { icon: "websockets.svg", language: "WebSockets" },
+  { icon: "socketio.svg", language: "Socket.IO" },
+  { icon: "nodejs.svg", language: "Node.js" },
+  { icon: "express.svg", language: "Express" },
+  { icon: "postgresql.svg", language: "PostgreSQL" },
+  { icon: "docker.svg", language: "Docker" },
+  { icon: "groq.svg", language: "Groq" },
+  { icon: "gemini.svg", language: "Gemini" },
+  { icon: "ollama.svg", language: "Ollama" },
   { icon: "tailwind.svg", language: "Tailwind CSS" },
-  { icon: "reactjs.svg", language: "ReactJS" },
+  { icon: "git.svg", language: "Git" },
   { icon: "vite.svg", language: "Vite" },
-  { icon: "nodejs.svg", language: "Node JS" },
-  { icon: "bootstrap.svg", language: "Bootstrap" },
-  { icon: "firebase.svg", language: "Firebase" },
-  { icon: "MUI.svg", language: "Material UI" },
   { icon: "vercel.svg", language: "Vercel" },
-  { icon: "SweetAlert.svg", language: "SweetAlert2" },
 ];
+
+const mergeFeaturedProjects = (projectData = []) => {
+  const featuredIds = new Set(featuredProjects.map((project) => String(project.id)));
+  const otherIds = new Set(otherProjects.map((project) => String(project.id)));
+  const filteredProjects = projectData.filter(
+    (project) => !featuredIds.has(String(project.id)) && !otherIds.has(String(project.id))
+  );
+
+  return [...featuredProjects, ...otherProjects, ...filteredProjects];
+};
 
 export default function FullWidthTabs() {
   const theme = useTheme();
@@ -148,16 +166,27 @@ export default function FullWidthTabs() {
         TechStack: doc.data().TechStack || [],
       }));
 
-      const certificateData = certificateSnapshot.docs.map((doc) => doc.data());
+      const mergedProjectData = mergeFeaturedProjects(projectData);
 
-      setProjects(projectData);
+      const remoteCertificates = certificateSnapshot.docs.map((doc) => doc.data());
+      const remoteCertificateIds = new Set(remoteCertificates.map((certificate) => certificate.id));
+      const certificateData = [
+        ...bundledCertificates.filter((certificate) => !remoteCertificateIds.has(certificate.id)),
+        ...remoteCertificates,
+      ];
+
+      setProjects(mergedProjectData);
       setCertificates(certificateData);
 
       // Store in localStorage
-      localStorage.setItem("projects", JSON.stringify(projectData));
+      localStorage.setItem("projects", JSON.stringify(mergedProjectData));
       localStorage.setItem("certificates", JSON.stringify(certificateData));
     } catch (error) {
       console.error("Error fetching data:", error);
+
+      const fallbackProjects = mergeFeaturedProjects();
+      setProjects(fallbackProjects);
+      localStorage.setItem("projects", JSON.stringify(fallbackProjects));
     }
   }, []);
 
@@ -178,6 +207,8 @@ export default function FullWidthTabs() {
   }, []);
 
   const displayedProjects = showAllProjects ? projects : projects.slice(0, initialItems);
+  const mainProjects = displayedProjects.filter((project) => project.Category !== "Other");
+  const otherPortfolioProjects = projects.filter((project) => project.Category === "Other");
   const displayedCertificates = showAllCertificates ? certificates : certificates.slice(0, initialItems);
 
   return (
@@ -289,7 +320,7 @@ export default function FullWidthTabs() {
           </Tabs>
         </AppBar>
 
-        <SwipeableViews
+        <div
           axis={theme.direction === "rtl" ? "x-reverse" : "x"}
           index={value}
           onChangeIndex={setValue}
@@ -297,7 +328,7 @@ export default function FullWidthTabs() {
           <TabPanel value={value} index={0} dir={theme.direction}>
             <div className="container mx-auto flex justify-center items-center overflow-hidden">
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 2xl:grid-cols-3 gap-5">
-                {displayedProjects.map((project, index) => (
+                {mainProjects.map((project, index) => (
                   <div
                     key={project.id || index}
                     data-aos={index % 3 === 0 ? "fade-up-right" : index % 3 === 1 ? "fade-up" : "fade-up-left"}
@@ -320,6 +351,36 @@ export default function FullWidthTabs() {
                   onClick={() => toggleShowMore('projects')}
                   isShowingMore={showAllProjects}
                 />
+              </div>
+            )}
+            {otherPortfolioProjects.length > 0 && (
+              <div className="mt-14 md:mt-20" data-aos="fade-up" data-aos-duration="1000">
+                <div className="flex items-center justify-between gap-4 mb-6">
+                  <div>
+                    <h3 className="text-2xl md:text-3xl font-bold text-white">Other Projects</h3>
+                    <p className="text-slate-400 mt-2 text-sm md:text-base max-w-2xl">
+                      A separate collection for non-AI work and supporting engineering projects.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 2xl:grid-cols-3 gap-5">
+                  {otherPortfolioProjects.map((project, index) => (
+                    <div
+                      key={project.id || index}
+                      data-aos={index % 2 === 0 ? "fade-up-right" : "fade-up-left"}
+                      data-aos-duration="1000"
+                    >
+                      <CardProject
+                        Img={project.Img}
+                        Title={project.Title}
+                        Description={project.Description}
+                        Link={project.Link}
+                        id={project.id}
+                      />
+                    </div>
+                  ))}
+                </div>
               </div>
             )}
           </TabPanel>
@@ -363,7 +424,7 @@ export default function FullWidthTabs() {
               </div>
             </div>
           </TabPanel>
-        </SwipeableViews>
+        </div>
       </Box>
     </div>
   );

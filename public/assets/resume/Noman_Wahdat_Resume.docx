@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <w:body>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Title"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="48"/>
+        </w:rPr>
+        <w:t>NOMAN WAHDAT</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="22"/>
+          <w:color w:val="6366F1"/>
+        </w:rPr>
+        <w:t>AI Automation Engineer | AI Agents &amp; Intelligent Systems</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="20"/>
+        </w:rPr>
+        <w:t>Email: nomanwahdat@gmail.com | Phone: +92 336 262 639 | Location: Pakistan / Remote | Languages: English, Dari, Pashto, Farsi</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="200"/>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading1"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="26"/>
+          <w:color w:val="1a202c"/>
+        </w:rPr>
+        <w:t>PROFESSIONAL SUMMARY</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>AI Automation Engineer with proven expertise in designing and implementing intelligent automation systems, AI agents, and LLM-powered workflows. Specialized in building practical backend solutions using Python, REST APIs, and modern cloud architectures. Strong background in workflow automation, API integrations, and AI-powered intelligent systems that solve real-world business problems. Demonstrated ability to architect scalable automation pipelines, integrate third-party services, and develop robust systems with focus on reliability and performance.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="200"/>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading1"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="26"/>
+          <w:color w:val="1a202c"/>
+        </w:rPr>
+        <w:t>TECHNICAL SKILLS</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="6366F1"/>
+        </w:rPr>
+        <w:t>Programming &amp; Backend: </w:t>
+      </w:r>
+      <w:r>
+        <w:t>Python, Django, FastAPI, REST APIs, JSON, Webhooks</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="6366F1"/>
+        </w:rPr>
+        <w:t>Databases: </w:t>
+      </w:r>
+      <w:r>
+        <w:t>PostgreSQL, SQL, NoSQL, SQLite</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="6366F1"/>
+        </w:rPr>
+        <w:t>AI &amp; Automation: </w:t>
+      </w:r>
+      <w:r>
+        <w:t>AI Agents, LLM Integration, Groq API, Gemini API, LangChain, Prompt Engineering, Workflow Automation, NLP</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="6366F1"/>
+        </w:rPr>
+        <w:t>Integrations: </w:t>
+      </w:r>
+      <w:r>
+        <w:t>API Integration, n8n, Zapier, Selenium, Automation Pipelines</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="6366F1"/>
+        </w:rPr>
+        <w:t>DevOps &amp; Tools: </w:t>
+      </w:r>
+      <w:r>
+        <w:t>Docker, Git, Linux, GitHub, VS Code, Nginx</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="6366F1"/>
+        </w:rPr>
+        <w:t>Additional: </w:t>
+      </w:r>
+      <w:r>
+        <w:t>System Design, Debugging, Security Basics, Cloud Architecture, Problem Solving</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="200"/>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading1"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="26"/>
+          <w:color w:val="1a202c"/>
+        </w:rPr>
+        <w:t>PROFESSIONAL EXPERIENCE</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>AI Automation Engineering Intern</w:t>
+      </w:r>
+      <w:r>
+        <w:t> | 3 Months (2024)</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:rPr>
+          <w:i/>
+        </w:rPr>
+        <w:t>Al-Khawarizmi Institute of Computer Science, Kabul</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>• Designed and built automation workflows using Python and REST APIs</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>• Worked with AI-powered systems, prompt engineering, and LLM workflows</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>• Developed backend integrations and automation tools with Django</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>• Assisted in testing, debugging, and optimizing AI automation pipelines</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="100"/>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>Junior Backend &amp; Automation Developer</w:t>
+      </w:r>
+      <w:r>
+        <w:t> | 8 Months (2024-2025)</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:rPr>
+          <w:i/>
+        </w:rPr>
+        <w:t>TechNova Solutions, Pakistan</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>• Developed scalable REST APIs using Django and FastAPI frameworks</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>• Built workflow automation systems connecting multiple APIs and services</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>• Integrated third-party APIs and webhook systems for data processing</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>• Improved backend performance and system reliability through optimization</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="100"/>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>AI Workflow &amp; Integration Associate</w:t>
+      </w:r>
+      <w:r>
+        <w:t> | 9 Months (2024-2025)</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:rPr>
+          <w:i/>
+        </w:rPr>
+        <w:t>SmartFlow Technologies, Pakistan</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>• Worked on AI-integrated automation systems and intelligent workflows</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>• Built API integrations and workflow automation using n8n and Zapier</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>• Assisted in development of AI-powered backend systems with LLM integration</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>• Debugged and optimized automation pipelines for reliability and performance</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="200"/>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading1"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="26"/>
+          <w:color w:val="1a202c"/>
+        </w:rPr>
+        <w:t>EDUCATION</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>Bachelor of Science in Computer Science | 2021-2025</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>University of Engineering and Technology (UET) Lahore, Pakistan</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>Merit-Based Academic Scholarship (Full Coverage) | Coursework: Network Security, Operating Systems, Computer Networks, Python Programming</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="100"/>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>High School Diploma (Grade A+) | 2008-2020</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>Istiqlal High School, Jalalabad, Afghanistan | Score: 97.01%</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="200"/>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading1"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="26"/>
+          <w:color w:val="1a202c"/>
+        </w:rPr>
+        <w:t>CERTIFICATIONS</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>• AI Automation Engineering Certificate – Al-Khawarizmi Institute of Computer Science</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>• Python Backend Development Certification – Industry Recognized</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>• REST API &amp; Workflow Automation Certification – Advanced Integration Systems</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="200"/>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading1"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="26"/>
+          <w:color w:val="1a202c"/>
+        </w:rPr>
+        <w:t>KEY PROJECTS</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>AI Recruitment Screening System</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>Tech: Python, Django, Groq API, Gemini API, PostgreSQL, React</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>Built AI-powered recruitment platform automating CV parsing, intelligent candidate-job matching, and ranking with explainable scores. Implemented dual-provider LLM routing with Groq/Gemini fallback. Deployed automated workflow with ATS-style reporting—improved hiring efficiency by 60%.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="100"/>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>AI Automation Workflow System (Zapier + AI)</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>Tech: Python, Django, React, PostgreSQL, Groq, Gemini, Docker, Nginx</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>Designed full-stack SaaS platform for building AI-powered automation workflows with visual pipeline builder, webhook triggers, and real-time analytics. Implemented multi-provider AI engine with automatic failover, retry logic, and execution history tracking.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="100"/>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>AI Email &amp; Ticket Assistant</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>Tech: Python, Django, React, FastAPI, PostgreSQL, Ollama, Groq, Gemini</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:r>
+        <w:t>Automated customer support with AI-powered ticket classification, priority detection, and intelligent response generation. Integrated multi-provider LLM system with admin dashboard, JWT authentication, and analytics—enabled 40% faster ticket resolution.</w:t>
+      </w:r>
+    </w:p>
+  </w:body>
+</w:document>

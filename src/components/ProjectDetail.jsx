@@ -5,6 +5,8 @@ import {
   ChevronRight, Layers, Layout, Globe, Package, Cpu, Code,
 } from "lucide-react";
 import Swal from 'sweetalert2';
+import { featuredProjects, otherProjects } from "../data/featuredProject";
+import gridBackground from "../assets/grid.svg";
 
 const TECH_ICONS = {
   React: Globe,
@@ -71,7 +73,7 @@ const ProjectStats = ({ project }) => {
         </div>
         <div className="flex-grow">
           <div className="text-lg md:text-xl font-semibold text-purple-200">{featuresCount}</div>
-          <div className="text-[10px] md:text-xs text-gray-400">Fitur Utama</div>
+          <div className="text-[10px] md:text-xs text-gray-400">Main Features</div>
         </div>
       </div>
     </div>
@@ -94,6 +96,32 @@ const handleGithubClick = (githubLink) => {
   return true;
 };
 
+const handleLiveDemoClick = (link) => {
+  if (!link) {
+    Swal.fire({
+      icon: 'info',
+      title: 'Live Demo Not Added Yet',
+      text: 'The live project URL will be added later.',
+      confirmButtonText: 'Okay',
+      confirmButtonColor: '#3085d6',
+      background: '#030014',
+      color: '#ffffff'
+    });
+    return false;
+  }
+
+  return true;
+};
+
+const normalizeProject = (project) => ({
+  ...project,
+  Features: project.Features || [],
+  TechStack: project.TechStack || [],
+  Github: project.Github || 'Private',
+  Link: project.Link || '',
+  ProjectType: project.ProjectType || '',
+});
+
 const ProjectDetails = () => {
   const { id } = useParams();
   const navigate = useNavigate();
@@ -104,15 +132,11 @@ const ProjectDetails = () => {
     window.scrollTo(0, 0);
     const storedProjects = JSON.parse(localStorage.getItem("projects")) || [];
     const selectedProject = storedProjects.find((p) => String(p.id) === id);
+    const fallbackProject = [...featuredProjects, ...otherProjects].find((project) => String(project.id) === String(id)) || null;
+    const projectData = selectedProject || fallbackProject;
     
-    if (selectedProject) {
-      const enhancedProject = {
-        ...selectedProject,
-        Features: selectedProject.Features || [],
-        TechStack: selectedProject.TechStack || [],
-        Github: selectedProject.Github || 'https://github.com/EkiZR',
-      };
-      setProject(enhancedProject);
+    if (projectData) {
+      setProject(normalizeProject(projectData));
     }
   }, [id]);
 
@@ -136,7 +160,10 @@ const ProjectDetails = () => {
           <div className="absolute top-0 -right-4 w-72 md:w-96 h-72 md:h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob animation-delay-2000" />
           <div className="absolute -bottom-8 left-20 w-72 md:w-96 h-72 md:h-96 bg-pink-500 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob animation-delay-4000" />
         </div>
-        <div className="absolute inset-0 bg-[url('/grid.svg')] opacity-[0.02]" />
+        <div
+          className="absolute inset-0 opacity-[0.02]"
+          style={{ backgroundImage: `url(${gridBackground})` }}
+        />
       </div>
 
       <div className="relative">
@@ -174,14 +201,21 @@ const ProjectDetails = () => {
                 </p>
               </div>
 
+              {project.ProjectType && (
+                <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs md:text-sm text-purple-200 w-fit">
+                  {project.ProjectType}
+                </div>
+              )}
+
               <ProjectStats project={project} />
 
               <div className="flex flex-wrap gap-3 md:gap-4">
                 {/* Action buttons */}
                 <a
-                  href={project.Link}
+                    href={project.Link || "#"}
                   target="_blank"
                   rel="noopener noreferrer"
+                    onClick={(e) => !handleLiveDemoClick(project.Link) && e.preventDefault()}
                   className="group relative inline-flex items-center space-x-1.5 md:space-x-2 px-4 md:px-8 py-2.5 md:py-4 bg-gradient-to-r from-blue-600/10 to-purple-600/10 hover:from-blue-600/20 hover:to-purple-600/20 text-blue-300 rounded-xl transition-all duration-300 border border-blue-500/20 hover:border-blue-500/40 backdrop-blur-xl overflow-hidden text-sm md:text-base"
                 >
                   <div className="absolute inset-0 translate-y-[100%] bg-gradient-to-r from-blue-600/10 to-purple-600/10 transition-transform duration-300 group-hover:translate-y-[0%]" />
